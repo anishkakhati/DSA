@@ -96,3 +96,4 @@ public class prob1 {
         sc.close();
     }
 }
+// this is just a comment
